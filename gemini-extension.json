@@ -1,0 +1,10 @@
+{
+  "name": "mejda",
+  "version": "1.3.0",
+  "description": "Mejda is a restaurant ordering pilot for Swieqi, St Julian’s (San Ġiljan), Pembroke and Sliema (Tas-Sliema), Malta. Ask in Maltese or English for takeaway or delivery, compare sample dishes and review a demo order with its full price. Payment and delivery are simulated.",
+  "mcpServers": {
+    "mejda": {
+      "httpUrl": "https://mejda-malta-pilot.daqqatid-75d7e2e4.workers.dev/assistant/mcp"
+    }
+  }
+}
